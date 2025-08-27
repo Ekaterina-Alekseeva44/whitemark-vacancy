@@ -1,0 +1,35 @@
+.rezume {
+    padding: 60px 0 120px;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+
+.rezume__wrapper-title {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 58px;
+    align-items: center;
+}
+
+.rezume__title {
+    text-transform: uppercase;
+    font-size: 48px;
+    font-weight: 200;
+    line-height: 58px;
+    color: rgba(29, 37, 45, 1);
+    margin: 0;
+}
+
+.rezume__title-text {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20px;
+    color: rgba(29, 37, 45, 1);
+    margin: 0;
+    width: 280px;
+    text-align: right;
+}
+
+
+
+

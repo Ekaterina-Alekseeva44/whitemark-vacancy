@@ -1,0 +1,48 @@
+.cookie {
+    width: 360px;
+    min-height: 150px;
+    background-color: rgba(29, 37, 45, 1);
+    padding: 26px 26px 16px;
+    position: fixed;
+    bottom: 252px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cookie__text {
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 15px;
+    color: rgba(255, 255, 255, 1);
+    margin: 0 0 16px;
+}
+
+.cookie__link {
+    text-decoration: underline;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 15px;
+    color: rgba(255, 255, 255, 1);
+}
+
+.cookie__btn {
+   font-size: 12px;
+    line-height: 14px;
+    padding: 9px;
+    border: none;
+    width: 100%;
+    margin: auto auto;
+}
+
+.cookie__icon {
+    color: #FFFFFF;
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    cursor: pointer;
+}
+
+.cookie__link:hover {
+    color: rgba(255, 255, 255, 0.5);
+}

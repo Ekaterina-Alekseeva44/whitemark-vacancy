@@ -1,0 +1,20 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form__wrapper-input {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+    row-gap: 44px;
+    margin: 0 0 48px;
+    width: 100%;
+}
+
+.form__btn {
+    width: 320px;
+}
+
